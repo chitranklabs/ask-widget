@@ -85,7 +85,7 @@
     "@chitrank2050/git-hygiene": "^0.5.1",
     "@clack/prompts": "^1.8.0",
     "@eslint/js": "^10.0.1",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.5.1",
     "@types/react": "^19.3.0",
