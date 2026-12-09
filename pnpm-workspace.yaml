@@ -29,7 +29,7 @@ minimumReleaseAgeExclude:
 overrides:
   '@chitrank2050/monoline-docs>astro': 7.4.14
   '@chitrank2050/monoline-docs>markdown-it': 15.0.3
-  '@typescript-eslint/typescript-estree>minimatch': 11.0.12
-  'markdownlint-cli>minimatch': 11.0.12
+  '@typescript-eslint/typescript-estree>minimatch': 11.0.11
+  'markdownlint-cli>minimatch': 11.0.11
   'markdownlint>re2js': 2.10.0
   'micromark-extension-math>katex': 0.19.1
