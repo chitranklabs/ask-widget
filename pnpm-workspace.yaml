@@ -25,8 +25,11 @@ minimumReleaseAgeExclude:
   - '@chitrank2050/monoline-docs@0.3.0'
   - '@chitrank2050/monoline-ui@0.5.2'
 
-# Patched transitive versions until Markdown tooling updates its dependency ranges.
+# Patched transitive versions until their parent packages update dependency ranges.
 overrides:
-  'markdownlint-cli>js-yaml': '^5.4.1'
-  'markdownlint-cli>smol-toml': '^1.9.0'
-  'micromark-extension-math>katex': '^0.19.0'
+  '@chitrank2050/monoline-docs>astro': 7.4.14
+  '@chitrank2050/monoline-docs>markdown-it': 15.0.3
+  '@typescript-eslint/typescript-estree>minimatch': 11.0.11
+  'markdownlint-cli>minimatch': 11.0.11
+  'markdownlint>re2js': 2.9.1
+  'micromark-extension-math>katex': 0.19.0
