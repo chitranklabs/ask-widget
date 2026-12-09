@@ -9,7 +9,7 @@
     "predev": "node generate-api.mjs"
   },
   "devDependencies": {
-    "@chitrank2050/monoline-docs": "^0.3.0",
+    "@chitrank2050/monoline-docs": "^0.4.0",
     "react-docgen-typescript": "^2.4.0"
   }
 }
